@@ -6,6 +6,6 @@ meta:
 build:
   additionalCommands: npm run build
 run:
-  command: npx next start -p 3000
+  command:  npx next start -H 0.0.0.0 -p 3000
   containerPort: 3000
   servicePort: 80
