@@ -1,0 +1,11 @@
+meta:
+  environment: node
+  toolchain:
+    name: npm
+    version: 22
+build:
+  additionalCommands: npm run build
+run:
+  command: npx next start -p 3000
+  containerPort: 3000
+  servicePort: 80

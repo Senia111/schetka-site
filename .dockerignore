@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+uploads
+.env
+.env.local
+*.tsbuildinfo
+schetka-site.zip
+schetka-site/

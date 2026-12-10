@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-unbounded), "Arial Black", system-ui, sans-serif;
+  --font-sans: var(--font-manrope), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --color-brand: #e60000;
+  --color-brand-dark: #b30000;
+  --color-sun: #fff200;
+  --color-ink: #111111;
+  --color-paper: #faf9f6;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: #ffffff;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.brutal {
+  border: 3px solid #111111;
+  box-shadow: 6px 6px 0 0 #111111;
+}
+
+.brutal-sm {
+  border: 3px solid #111111;
+  box-shadow: 4px 4px 0 0 #111111;
+}
+
+.btn-brutal {
+  border: 3px solid #111111;
+  box-shadow: 4px 4px 0 0 #111111;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
+.btn-brutal:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 6px 6px 0 0 #111111;
+}
+
+.btn-brutal:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 0 #111111;
+}
